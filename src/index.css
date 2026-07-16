@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@import "./tokens/design-tokens.css";
+@import "./tokens/colors.tokens.css";
+@import "./tokens/typography.tokens.css";
+@import "./tokens/spacing.tokens.css";

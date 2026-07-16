@@ -1,0 +1,121 @@
+/*
+ * src/tokens/colors.tokens.css
+ * Figma 소스: https://www.figma.com/design/UfVZDv5Mh86caMe1GuyUMy (node 146:10144)
+ * 추출: get_variable_defs — Primitive 팔레트 → Semantic 참조 2계층 구조
+ * *.tokens.css 파일은 hardcode hook 검사 면제(SSOT)
+ */
+
+@theme {
+  /* ════════════════════════════════════════════
+     LAYER 1 — Primitive (팔레트)
+     Figma 변수명 규칙: category/scale → --color-category-scale
+     ════════════════════════════════════════════ */
+
+  /* ── Static ─────────────────────────────── */
+  --color-static-white: #ffffff;
+  --color-static-black: #222222;
+
+  /* ── Blue ───────────────────────────────── */
+  --color-blue-100: #e9f1ff;
+  --color-blue-200: #c8dcff;
+  --color-blue-300: #a6c6ff;
+  --color-blue-400: #84b1ff;
+  --color-blue-500: #609afe;
+  --color-blue-600: #377cf4;
+  --color-blue-700: #125de6;
+  --color-blue-800: #1446c8;
+  --color-blue-900: #162faa;
+
+  /* ── Neutral ────────────────────────────── */
+  --color-neutral-100: #f9f9f9;
+  --color-neutral-200: #f4f4f4;
+  --color-neutral-300: #eeeeee;
+  --color-neutral-400: #e5e5e5;
+  --color-neutral-500: #dddddd;
+  --color-neutral-600: #cccccc;
+  --color-neutral-700: #aaaaaa;
+  --color-neutral-800: #777777;
+  --color-neutral-850: #444444;
+  --color-neutral-900: #555555;
+
+  /* ── Red ────────────────────────────────── */
+  --color-red-100: #fff0f0;
+  --color-red-200: #ffd6d6;
+  --color-red-300: #ffadad;
+  --color-red-500: #e14040;
+  --color-red-700: #b31111;
+
+  /* ── Green ──────────────────────────────── */
+  --color-green-100: #f2ffe8;
+  --color-green-200: #c4eed4;
+  --color-green-300: #6fd395;
+  --color-green-500: #1ca653;
+  --color-green-700: #1a7a33;
+
+  /* ── Purple ─────────────────────────────── */
+  --color-purple-100: #f6e9ff;
+  --color-purple-200: #e2c4ff;
+  --color-purple-300: #bf84f5;
+  --color-purple-500: #9421db;
+  --color-purple-700: #6b18a0;
+
+  /* ════════════════════════════════════════════
+     LAYER 2 — Semantic (역할 기반 참조)
+     Figma 변수명 규칙: category/role → --color-category-role
+     ════════════════════════════════════════════ */
+
+  /* ── Text ───────────────────────────────── */
+  --color-text-default:   var(--color-static-black);
+  --color-text-primary:   var(--color-blue-700);
+  --color-text-secondary: var(--color-neutral-900);
+  --color-text-disabled:  var(--color-neutral-700);
+
+  /* ── Background ─────────────────────────── */
+  --color-bg-canvas:  var(--color-static-white);
+  --color-bg-surface: var(--color-neutral-100);
+  --color-bg-subtle:  var(--color-neutral-200);
+  --color-bg-muted:   var(--color-neutral-400);
+  --color-bg-inverse: var(--color-neutral-850);
+
+  /* ── Border ─────────────────────────────── */
+  --color-border-subtle:  var(--color-neutral-300);
+  --color-border-default: var(--color-neutral-500);
+  --color-border-medium:  var(--color-neutral-600);
+  --color-border-strong:  var(--color-neutral-700);
+  --color-border-primary: var(--color-blue-700);
+  --color-border-caution: var(--color-red-700);
+  --color-border-inverse: var(--color-static-white);
+
+  /* ── Icon ───────────────────────────────── */
+  --color-icon-default:  var(--color-static-black);
+  --color-icon-subtle:   var(--color-neutral-700);
+  --color-icon-accent:   var(--color-blue-700);
+  --color-icon-on-white: var(--color-neutral-100);
+  --color-icon-tertiary: var(--color-neutral-500);
+
+  /* ── Interactive ────────────────────────── */
+  --color-interactive-primary: var(--color-blue-700);
+  --color-interactive-hover:   var(--color-blue-800);
+  --color-interactive-light:   var(--color-blue-100);
+
+  /* ── Status ─────────────────────────────── */
+  --color-status-critical:         var(--color-red-500);
+  --color-status-critical-surface: var(--color-red-100);
+  --color-status-success:          var(--color-green-500);
+  --color-status-success-surface:  var(--color-green-100);
+  --color-status-urgent:           var(--color-purple-500);
+  --color-status-urgent-surface:   var(--color-purple-100);
+  --color-status-info:             var(--color-blue-400);
+  --color-status-info-surface:     var(--color-blue-100);
+
+  /* ── Fill ───────────────────────────────── */
+  --color-fill-default:      var(--color-static-black);
+  --color-fill-white:        var(--color-static-white);
+  --color-fill-primary-01:   var(--color-blue-700);
+  --color-fill-primary-02:   var(--color-blue-800);
+  --color-fill-secondary-01: var(--color-neutral-800);
+  --color-fill-secondary-02: var(--color-neutral-900);
+  --color-fill-tertiary-01:  var(--color-neutral-100);
+  --color-fill-subtle:       var(--color-neutral-100);
+  --color-fill-muted:        var(--color-neutral-400);
+}

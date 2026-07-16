@@ -1,0 +1,113 @@
+/*
+ * src/tokens/typography.tokens.css
+ * Figma 소스: https://www.figma.com/design/UfVZDv5Mh86caMe1GuyUMy (node 75:3942)
+ * 추출: get_variable_defs — Typography 합성 스타일 → Tailwind v4 @utility 클래스
+ * 타이포그래피는 font-size + font-weight + line-height 합성값이므로 CSS 변수 대신 @utility 사용
+ * *.tokens.css 파일은 hardcode hook 검사 면제(SSOT)
+ *
+ * Figma Primitive 변수 매핑 (내부 참조용):
+ *   size/*      → font-size (rem 변환: px ÷ 16)
+ *   lineHeight/* → line-height (rem 변환: px ÷ 16)
+ *   weight/*    → font-weight
+ *   family/pretendard → --font-pretendard
+ */
+
+/* ── Font Family Token ───────────────────────────────── */
+@theme {
+  --font-pretendard: 'Pretendard variable', 'Pretendard', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ════════════════════════════════════════════════════════
+   @utility 타이포그래피 클래스
+   네이밍: Typography/<Name> → .typo-<kebab-case>
+   ════════════════════════════════════════════════════════ */
+
+/* Typography/Display — size:34 weight:700 lineHeight:50 */
+@utility typo-display {
+  font-family: var(--font-pretendard);
+  font-size: 2.125rem;
+  font-weight: 700;
+  line-height: 3.125rem;
+  letter-spacing: 0;
+}
+
+/* Typography/Heading 1 — size:22 weight:400 lineHeight:34 */
+@utility typo-heading-1 {
+  font-family: var(--font-pretendard);
+  font-size: 1.375rem;
+  font-weight: 400;
+  line-height: 2.125rem;
+  letter-spacing: 0;
+}
+
+/* Typography/Heading 2 — size:20 weight:400 lineHeight:28 */
+@utility typo-heading-2 {
+  font-family: var(--font-pretendard);
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1.75rem;
+  letter-spacing: 0;
+}
+
+/* Typography/Heading 3 — size:19 weight:700 lineHeight:34 */
+@utility typo-heading-3 {
+  font-family: var(--font-pretendard);
+  font-size: 1.1875rem;
+  font-weight: 700;
+  line-height: 2.125rem;
+  letter-spacing: 0;
+}
+
+/* Typography/Heading 4 — size:18 weight:400 lineHeight:44 */
+@utility typo-heading-4 {
+  font-family: var(--font-pretendard);
+  font-size: 1.125rem;
+  font-weight: 400;
+  line-height: 2.75rem;
+  letter-spacing: 0;
+}
+
+/* Typography/Body Large — size:16 weight:500 lineHeight:20 */
+@utility typo-body-large {
+  font-family: var(--font-pretendard);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  letter-spacing: 0;
+}
+
+/* Typography/Body Base — size:15 weight:500 lineHeight:22 */
+@utility typo-body-base {
+  font-family: var(--font-pretendard);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.375rem;
+  letter-spacing: 0;
+}
+
+/* Typography/Body Small — size:14 weight:400 lineHeight:20 */
+@utility typo-body-small {
+  font-family: var(--font-pretendard);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+  letter-spacing: 0;
+}
+
+/* Typography/Caption Base — size:13 weight:400 lineHeight:20 */
+@utility typo-caption-base {
+  font-family: var(--font-pretendard);
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+  letter-spacing: 0;
+}
+
+/* Typography/Caption Small — size:12 weight:400 lineHeight:18 */
+@utility typo-caption-small {
+  font-family: var(--font-pretendard);
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.125rem;
+  letter-spacing: 0;
+}

@@ -1,0 +1,57 @@
+@theme {
+  /* ── Color · Surface ──────────────────────────────── */
+  --color-surface:          oklch(99% 0 0);
+  --color-surface-elevated: oklch(96% 0 0);
+  --color-surface-overlay:  oklch(93% 0 0);
+
+  /* ── Color · Content (text) ──────────────────────── */
+  --color-content:        oklch(15% 0 0);
+  --color-content-muted:  oklch(45% 0 0);
+  --color-content-subtle: oklch(65% 0 0);
+
+  /* ── Color · Brand ───────────────────────────────── */
+  --color-primary:    oklch(50% 0.2 250);
+  --color-on-primary: oklch(99% 0 0);
+
+  /* ── Color · Border ──────────────────────────────── */
+  --color-border:        oklch(85% 0 0);
+  --color-border-strong: oklch(70% 0 0);
+
+  /* ── Color · Feedback ────────────────────────────── */
+  --color-error:   oklch(55% 0.22 25);
+  --color-warning: oklch(72% 0.16 65);
+  --color-success: oklch(52% 0.16 145);
+  --color-info:    oklch(55% 0.15 240);
+
+  /* ── Spacing ─────────────────────────────────────── */
+  --spacing-xs:  0.25rem;
+  --spacing-sm:  0.5rem;
+  --spacing-md:  1rem;
+  --spacing-lg:  1.5rem;
+  --spacing-xl:  2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 4rem;
+
+  /* ── Border Radius ───────────────────────────────── */
+  --radius-sm:   0.25rem;
+  --radius-md:   0.375rem;
+  --radius-lg:   0.5rem;
+  --radius-xl:   0.75rem;
+  --radius-full: 9999px;
+
+  /* ── Typography · Family ─────────────────────────── */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* ── Shadow ──────────────────────────────────────── */
+  --shadow-sm: 0 1px 2px 0 oklch(0% 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px oklch(0% 0 0 / 0.1), 0 2px 4px -2px oklch(0% 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px oklch(0% 0 0 / 0.1), 0 4px 6px -4px oklch(0% 0 0 / 0.1);
+
+  /* ── Breakpoint ──────────────────────────────────── */
+  --breakpoint-sm:  640px;
+  --breakpoint-md:  768px;
+  --breakpoint-lg:  1024px;
+  --breakpoint-xl:  1280px;
+  --breakpoint-2xl: 1536px;
+}

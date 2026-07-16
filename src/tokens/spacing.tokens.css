@@ -1,0 +1,26 @@
+/*
+ * src/tokens/spacing.tokens.css
+ * Figma 소스: https://www.figma.com/design/UfVZDv5Mh86caMe1GuyUMy (node 146:10144, 155:5240)
+ * 추출: get_variable_defs — scale/*, radius/* 변수
+ * *.tokens.css 파일은 hardcode hook 검사 면제(SSOT)
+ *
+ * [설계 결정] --spacing: 0.0625rem (1px base)
+ *   Figma scale/N = N px 이므로 Tailwind 숫자 유틸리티를 1:1 대응시킴.
+ *   p-4=4px, p-8=8px, p-16=16px, p-24=24px
+ *   의미 기반 네이밍(p-md, p-lg 등)은 design-tokens.css의 --spacing-* 유지.
+ */
+
+@theme {
+  /* ── Spacing Base ────────────────────────────────────
+     Figma scale/N → Tailwind p-N, m-N, gap-N, w-N, h-N 등
+     모든 Tailwind 숫자 유틸리티가 N px로 해석됨.
+     ─────────────────────────────────────────────────── */
+  --spacing: 0.0625rem; /* 1px */
+
+  /* ── Border Radius ───────────────────────────────────
+     Figma radius/N → --radius-N → rounded-N
+     ─────────────────────────────────────────────────── */
+  --radius-1:  0.0625rem; /* 1px  — Figma radius/1  */
+  --radius-2:  0.125rem;  /* 2px  — Figma radius/2  */
+  --radius-18: 1.125rem;  /* 18px — Figma radius/18 */
+}
